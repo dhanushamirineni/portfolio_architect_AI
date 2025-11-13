@@ -1,0 +1,5 @@
+{
+  "name": "Portfolio Architect AI",
+  "description": "An AI-powered tool that instantly generates a beautiful, modern portfolio website from your resume. Upload your resume, let our AI parse the details, preview your site with various themes and fonts, and download the complete HTML code.",
+  "requestFramePermissions": []
+}
